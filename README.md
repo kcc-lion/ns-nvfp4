@@ -1,7 +1,7 @@
 # NVFP4 Newton–Schulz with an adaptive shift
 
 Code for the blog post *Towards numerically stable NVFP4 Newton-Schulz Orthogonalization*
-(Kai Lion, 2026).
+(Kai Lion, 2026). A standalone version is contained as HTML file in this repo. 
 
 Muon orthogonalizes its momentum matrices with Newton–Schulz (NS), usually in BF16. With
 all three matrix products of an iteration in NVFP4, another iteration can make the result
